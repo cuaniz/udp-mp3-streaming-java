@@ -1,0 +1,23 @@
+# Java / Maven
+target/
+build/
+bin/
+out/
+*.class
+*.jar
+*.war
+*.ear
+
+# IDE / OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Local audio files are intentionally not committed
+canciones/*
+!canciones/.gitkeep
